@@ -16,3 +16,5 @@ Git notatnik
 
 `git commit -a -m "opis zmiany"` - `git commit` od razu z komentarzem i pominięciem `git add`
 
+`git rm` - aby usunąć plik z Gita, należy go najpierw wyrzucić ze zbioru plików śledzonych, a następnie zatwierdzić zmiany. Dodatkowo usuwa plik z katalogu roboczego.
+
