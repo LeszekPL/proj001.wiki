@@ -33,3 +33,24 @@ uruchomienie `git rm` doda do poczekalni operację usunięcia pliku. Przy kolejn
 
 `git log -p -2` - pokazuje różnice wprowadzone z każdą rewizją. Opcja -2 ogranicza zbiór do dwóch ostatnich wpisów.
 
+`git log --stat` - skrócone statystyki każdej z zatwierdzonych zmian
+
+Pozostałe opcje:
+
+`-p` 	Pokaż pod każdą zmianą powiązaną łatkę
+
+`--stat` 	Pokaż pod każdą zmianą statystyki zmodyfikowanych plików
+
+`--shortstat` 	Pokaż wyłącznie zmienione/wstawione/usunięte linie z polecenia --stat
+
+`--name-only` 	Pokaż pod każdą zmianą listę zmodyfikowanych plików
+
+`--name-status` 	Pokaż listę plików o dodanych/zmodyfikowanych/usuniętych informacjach.
+
+`--abbrev-commit` 	Pokaż tylko pierwsze kilka znaków (zamiast 40-tu) sumy kontrolnej SHA-1.
+
+`--relative-date` 	Pokaż datę w formacie względnym (np. 2 tygodnie temu)
+
+`--graph` 	Pokaż graf ASCII gałęzi oraz historię scaleń obok wyniku.
+
+`--pretty` 	Pokaż zatwierdzone zmiany w poprawionym formacie. Dostępne opcje obejmują oneline, short, full, fuller oraz format (gdzie określa własny format)
