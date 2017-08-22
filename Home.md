@@ -54,3 +54,20 @@ Pozostałe opcje:
 `--graph` 	Pokaż graf ASCII gałęzi oraz historię scaleń obok wyniku.
 
 `--pretty` 	Pokaż zatwierdzone zmiany w poprawionym formacie. Dostępne opcje obejmują oneline, short, full, fuller oraz format (gdzie określa własny format)
+
+git log --since=2.weeks - ograiczenia czasowe  --since (od) oraz --until (do) 
+
+git log --author pozwala wybierać po konkretnym autorze, 
+
+git log --grep wyszukiwanie po słowach kluczowych zawartych w notkach zmian
+
+-(n) 	Pokaż tylko ostatnie n rewizji.
+
+--since, --after 	Ogranicza rewizje do tych wykonanych po określonej dacie.
+
+--until, --before 	Ogranicza rewizje do tych wykonanych przed określoną datą.
+
+--author 	Pokazuje rewizje, których wpis autora pasuje do podanego.
+
+
+--committer 	Pokazuje jedynie te rewizje w których osoba zatwierdzająca zmiany pasuje do podanej.
