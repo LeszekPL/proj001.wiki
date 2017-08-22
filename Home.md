@@ -76,4 +76,6 @@ git commit --amend - poprawka do ostaniej rewizji, jeśli chcemy. Aby poprawić 
 
 `git reset HEAD plik` - usuwa plik z poczekalni podobnie jak `git rm --cached`, z tą różnicą, że `rm` można przekazywać pliki, katalogi lub wyrażenia globalne.
 
+UWAGA !!! Używać tylko mając 100% pewności - lepiej użyć schowka `stash` albo gałęzi.
+`git checkout -- plik` - cofnięcie wprowadzone modyfikacje czyli przywrócić plik do stanu w jakim był po ostatniej rewizji (lub początkowym sklonowaniu, lub jakkolwiek dostał się do katalogu roboczego)
 
