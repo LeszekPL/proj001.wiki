@@ -74,4 +74,6 @@ git log --grep wyszukiwanie po słowach kluczowych zawartych w notkach zmian
 
 git commit --amend - poprawka do ostaniej rewizji, jeśli chcemy. Aby poprawić wcześniejszą, błędną rewizję, wystarczy uruchomić git commit raz jeszcze, z opcją --amend. Jeśli nie wykonaliśmy żadnych zmian od ostatniej migawki to będzie możliwość zmiany komentarza.
 
-git reset HEAD plik - usuwa plik z poczekalni podobnie jak `git rm --cached`, z tą różnicą, że `rm` można przekazywać pliki, katalogi lub wyrażenia globalne.
+`git reset HEAD plik` - usuwa plik z poczekalni podobnie jak `git rm --cached`, z tą różnicą, że `rm` można przekazywać pliki, katalogi lub wyrażenia globalne.
+
+
