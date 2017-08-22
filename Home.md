@@ -29,3 +29,7 @@ uruchomienie `git rm` doda do poczekalni operację usunięcia pliku. Przy kolejn
 
 `git add README`
 
+`git log` - uruchomione bez argumentów, listuje zmiany zatwierdzone w repozytorium.
+
+`git log -p -2` - pokazuje różnice wprowadzone z każdą rewizją. Opcja -2 ogranicza zbiór do dwóch ostatnich wpisów.
+
