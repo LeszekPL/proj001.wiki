@@ -12,5 +12,7 @@ Git notatnik
 
 `git commit -v` - do komentarza trafią również poszczególne zmodyfikowane wiersze, pokazując, co dokładnie zrobiłem.
 
+`git commit -m "opis zmiany"` - `git commit` od razu z komentarzem
 
+`git commit -a -m "opis zmiany"` - `git commit` od razu z komentarzem i pominięciem `git add`
 
