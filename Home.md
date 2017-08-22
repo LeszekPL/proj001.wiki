@@ -21,11 +21,11 @@ uruchomienie `git rm` doda do poczekalni operację usunięcia pliku. Przy kolejn
 
 `git rm --cached plik` - możliwość zachowywania plików w drzewie roboczym ale usuwania ich z poczekalni. Innymi słowy, możesz chcieć trzymać plik na dysku ale nie chcieć, żeby Git go dalej śledził.
 
-git mv file_from file_to - przeniesienie plików, równoważne z 
+`git mv file_from file_to` - przeniesienie plików, równoważne z 
 
-mv README.txt README
+`mv README.txt README`
 
-git rm README.txt
+`git rm README.txt`
 
-git add README
+`git add README`
 
