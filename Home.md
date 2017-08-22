@@ -16,5 +16,9 @@ Git notatnik
 
 `git commit -a -m "opis zmiany"` - `git commit` od razu z komentarzem i pominięciem `git add`
 
-`git rm` - aby usunąć plik z Gita, należy go najpierw wyrzucić ze zbioru plików śledzonych, a następnie zatwierdzić zmiany. Dodatkowo usuwa plik z katalogu roboczego.
+`git rm` - aby usunąć plik z Gita, należy go najpierw wyrzucić ze zbioru plików śledzonych, a następnie zatwierdzić zmiany. Dodatkowo usuwa plik z katalogu roboczego. Jeśli najpierw usuniemy plik z katalogu roboczego (`rm/delete`)
+uruchomienie `git rm` doda do poczekalni operację usunięcia pliku. Przy kolejnej rewizji, plik zniknie i nie będzie dłużej śledzony. Jeśli zmodyfikowałeś go wcześniej i dodałeś już do indeksu oczekujących zmian, musisz wymusić usunięcie opcją `-f`. Spowodowane jest to wymogami bezpieczeństwa, aby uchronić cię przed usunięciem danych, które nie zostały jeszcze zapamiętane w żadnej migawce i które później nie będą mogły być odtworzone z repozytorium Gita.
+
+`git rm --cached plik` - możliwość zachowywania plików w drzewie roboczym ale usuwania ich z poczekalni. Innymi słowy, możesz chcieć trzymać plik na dysku ale nie chcieć, żeby Git go dalej śledził.
+
 
